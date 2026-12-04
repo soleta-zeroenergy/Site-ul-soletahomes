@@ -11,7 +11,7 @@ const meta     = getCategoryMeta(CATEGORY);
 
 export const metadata: Metadata = {
   ...withCanonical(meta.href),
-  title:       "Holiday Homes | Built Projects | Soleta",
+  title:       "Holiday Homes | Built Projects",
   description: "Soleta holiday and retreat homes — premium compact architecture for rest, nature, and an authentic connection to the landscape.",
 };
 

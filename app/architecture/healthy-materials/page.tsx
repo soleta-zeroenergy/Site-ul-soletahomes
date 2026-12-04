@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/architecture/healthy-materials"),
-  title: "Healthy Materials | Architecture & Design | Soleta",
+  title: "Healthy Materials | Architecture & Design",
   description:
     "Natural insulation (wood fibre, hemp, wool, etc.), formaldehyde-free adhesives, vapour-permeable construction. Materials selected for durability, indoor quality, and honest behaviour over time.",
 };

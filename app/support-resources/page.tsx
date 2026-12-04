@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withCanonical } from "@/lib/seo";
 import { Hero }          from "@/components/sections/Hero";
 import { SectionIntro }  from "@/components/sections/SectionIntro";
 import { CardGrid }      from "@/components/sections/CardGrid";
@@ -15,6 +16,7 @@ import {
 } from "@/lib/content/support-resources";
 
 export const metadata: Metadata = {
+  ...withCanonical("/support-resources"),
   title: "Support & Resources",
   description:
     "Catalog, frequently asked questions, guidance for choosing a house model, and clear next steps — everything you need before your first conversation with Soleta.",

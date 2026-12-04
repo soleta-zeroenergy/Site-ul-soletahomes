@@ -61,7 +61,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/discover-soleta`,                      lastModified, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/build-with-us`,                        lastModified, changeFrequency: "monthly", priority: 0.75 },
     { url: `${base}/inspiration`,                          lastModified, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${base}/diy-e-shop`,                            lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${base}/professionals`,                        lastModified, changeFrequency: "monthly", priority: 0.6 },
 
     /* ── Tier 3 — Journal ─────────────────────────────────────────────────── */

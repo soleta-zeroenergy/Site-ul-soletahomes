@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/architecture/design-language"),
-  title: "Design Language | Architecture & Design | Soleta",
+  title: "Design Language | Architecture & Design",
   description:
     "The principles behind Soleta's architectural approach: site response, light and glazing, proportion, interior continuity, and designed flexibility.",
 };

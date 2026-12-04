@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/process/engineering"),
-  title: "Engineering | Process & Services | Soleta",
+  title: "Engineering | Process & Services",
   description:
     "Structural calculations, energy model, manufacturing drawings, and support for permit documentation. Every technical decision must be resolved before a single element is produced.",
 };

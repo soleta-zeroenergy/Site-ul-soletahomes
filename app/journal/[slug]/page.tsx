@@ -27,7 +27,7 @@ export async function generateMetadata({
   if (!article) return {};
   return {
     ...withCanonical(`/journal/${slug}`),
-    title:       `${article.title} | Soleta Journal`,
+    title:       `${article.title}`,
     description: article.excerpt,
   };
 }

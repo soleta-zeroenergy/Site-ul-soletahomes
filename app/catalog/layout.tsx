@@ -3,7 +3,7 @@ import { withCanonical } from "@/lib/seo";
 
 export const metadata: Metadata = {
   ...withCanonical("/catalog"),
-  title: "Download the Catalogue | Soleta Homes",
+  title: "Download the Catalogue",
   description:
     "The complete Soleta catalogue — all models, specifications, materials, ZeroEnergy systems and pricing guide. Free download.",
 };

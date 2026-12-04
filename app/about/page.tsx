@@ -17,7 +17,7 @@ import {
 
 export const metadata: Metadata = {
   ...withCanonical("/about"),
-  title: "About Soleta | Timber Architecture Since 2011 | Soleta Homes",
+  title: "About Soleta | Timber Architecture Since 2011",
   description:
     "Soleta was founded in 2011 by Cătălin Butmălai. Over 86 homes delivered across Europe. The story, the structural system and the values behind one of Europe's most internationally recognised timber architecture practices.",
 };

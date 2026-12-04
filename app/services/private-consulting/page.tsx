@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/services/private-consulting"),
-  title: "Private Consulting | Services | Soleta",
+  title: "Private Consulting | Services",
   description:
     "A structured session with our design and technical team. We review your site, your brief and your budget — and give you an honest picture of what is feasible before any commitment.",
 };

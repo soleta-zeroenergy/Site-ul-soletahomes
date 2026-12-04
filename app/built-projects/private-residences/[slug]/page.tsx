@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!project) return {};
   return {
     ...withCanonical(projectHref(project)),
-    title: `${project.title} | ${[project.location, project.country].filter(Boolean).join(", ")} | Soleta`,
+    title: `${project.title} | ${[project.location, project.country].filter(Boolean).join(", ")}`,
     description: project.summary,
   };
 }

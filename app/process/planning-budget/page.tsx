@@ -19,7 +19,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/process/planning-budget"),
-  title: "Planning & Budget | Process & Services | Soleta",
+  title: "Planning & Budget | Process & Services",
   description:
     "How budget clarity is built into a Soleta project — no fixed online price list, indicative clarity first, and a formal offer only once design, engineering, scope and site information are sufficient.",
 };

@@ -8,7 +8,7 @@ import { breadcrumb, jsonLd } from "@/lib/structured-data";
 /* ── Metadata ────────────────────────────────────────────────────────────── */
 export const metadata: Metadata = {
   ...withCanonical("/contact"),
-  title:       "Contact | Soleta Homes",
+  title:       "Contact",
   description:
     "Call, WhatsApp, email, or send a general inquiry. Monday–Friday, 09:00–20:00 EET/EEST. We normally reply within 24 hours.",
 };

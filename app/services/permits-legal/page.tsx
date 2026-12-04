@@ -9,7 +9,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/services/permits-legal"),
-  title: "Permits & Legal Coordination | Services | Soleta",
+  title: "Permits & Legal Coordination | Services",
   description:
     "Support for building permit preparation and coordination. Depending on local requirements, Soleta can provide technical support and documentation and collaborate with local professionals in any country. Permit outcomes depend on local authorities.",
 };

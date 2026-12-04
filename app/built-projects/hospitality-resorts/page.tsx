@@ -13,7 +13,7 @@ const meta     = getCategoryMeta(CATEGORY);
 
 export const metadata: Metadata = {
   ...withCanonical(meta.href),
-  title:       "Hospitality & Resorts | Built Projects | Soleta",
+  title:       "Hospitality & Resorts | Built Projects",
   description: "Soleta hospitality and resort projects — timber architecture for hotels, restaurants, and summer terraces.",
   robots: { index: false, follow: false },
 };

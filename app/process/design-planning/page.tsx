@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/process/design-planning"),
-  title: "Design & Planning | Process & Services | Soleta",
+  title: "Design & Planning | Process & Services",
   description:
     "Turning your brief into a developed architectural proposal — plans, elevations, 3D visualisations, and material selections. Nothing is fixed until you approve it.",
 };

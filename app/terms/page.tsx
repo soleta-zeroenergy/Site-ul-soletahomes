@@ -6,7 +6,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 /* ── Metadata ────────────────────────────────────────────────────────────── */
 export const metadata: Metadata = {
   ...withCanonical("/terms"),
-  title:       "Terms of Use | Soleta Homes",
+  title:       "Terms of Use",
   description:
     "The terms governing use of the Soleta Homes website and the information made available through it.",
 };

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withCanonical } from "@/lib/seo";
 import { Hero }              from "@/components/sections/Hero";
 import { SectionIntro }      from "@/components/sections/SectionIntro";
 import { EditorialGallery }  from "@/components/sections/EditorialGallery";
@@ -11,6 +12,7 @@ import {
 } from "@/lib/content/inspiration";
 
 export const metadata: Metadata = {
+  ...withCanonical("/inspiration"),
   title: "Inspiration",
   description:
     "Architecture, interiors, atmosphere, and living with wood — ideas and images from the Soleta world.",

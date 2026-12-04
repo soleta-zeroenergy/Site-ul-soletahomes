@@ -13,7 +13,7 @@ const meta     = getCategoryMeta(CATEGORY);
 
 export const metadata: Metadata = {
   ...withCanonical(meta.href),
-  title:       "Educational & Public | Built Projects | Soleta",
+  title:       "Educational & Public | Built Projects",
   description: "Soleta educational and public buildings — timber architecture for schools, kindergartens, community centres, and public spaces.",
   robots: { index: false, follow: false },
 };

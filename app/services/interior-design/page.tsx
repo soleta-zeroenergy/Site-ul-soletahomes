@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/services/interior-design"),
-  title: "Interior Design | Services | Soleta",
+  title: "Interior Design | Services",
   description:
     "Material continuity, built-in design and lighting as spatial structure. The interior design service extends the logic of the architecture to every surface and every integrated element.",
 };

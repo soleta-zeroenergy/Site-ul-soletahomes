@@ -11,7 +11,7 @@ const meta       = getCategoryMeta(CATEGORY);
 
 export const metadata: Metadata = {
   ...withCanonical(meta.href),
-  title:       "Private Residences | Built Projects | Soleta",
+  title:       "Private Residences | Built Projects",
   description: "Soleta private residences — architect-designed timber homes built across Europe.",
 };
 

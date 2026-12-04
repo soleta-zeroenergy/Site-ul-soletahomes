@@ -6,7 +6,7 @@ import { faqSchema, breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/collection/classic"),
-  title: "Classic Soleta Homes | Timber Frame Family Homes",
+  title: "Classic | Timber Frame Family Homes",
   description:
     "The most requested Soleta family of homes — generous proportions, enduring materials, and a design that feels naturally at home in any landscape.",
 };

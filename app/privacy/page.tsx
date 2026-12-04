@@ -6,7 +6,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 /* ── Metadata ────────────────────────────────────────────────────────────── */
 export const metadata: Metadata = {
   ...withCanonical("/privacy"),
-  title:       "Privacy Policy | Soleta Homes",
+  title:       "Privacy Policy",
   description:
     "How Soleta Homes collects, uses, and handles personal information submitted through the website, enquiry forms, and project discussions.",
 };

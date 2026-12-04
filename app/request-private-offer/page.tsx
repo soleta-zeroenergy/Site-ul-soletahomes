@@ -15,7 +15,7 @@ import {
 
 export const metadata: Metadata = {
   ...withCanonical("/request-private-offer"),
-  title: "Request a Private Consultation | Soleta Homes",
+  title: "Request a Private Consultation",
   description:
     "Submit your project brief to Soleta. Tell us about your site, intended use, timeline, and budget — and we will reply with a specific written assessment of what is feasible.",
 };

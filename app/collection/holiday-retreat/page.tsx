@@ -6,7 +6,7 @@ import { faqSchema, breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/collection/holiday-retreat"),
-  title: "Holiday & Retreat Homes | Timber Cabins & Lodges | Soleta",
+  title: "Holiday & Retreat Homes | Timber Cabins & Lodges",
   description:
     "Compact homes in engineered timber for rest, nature, and an authentic connection to the landscape. Ground screw foundations are possible — the homes can be relocated. ZeroEnergy option.",
 };

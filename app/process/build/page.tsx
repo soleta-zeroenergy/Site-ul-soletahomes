@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/process/build"),
-  title: "Build | Process & Services | Soleta",
+  title: "Build | Process & Services",
   description:
     "Factory manufacturing and on-site assembly. Every structural element is produced under controlled conditions, loaded in assembly order, and erected on your site by our team.",
 };

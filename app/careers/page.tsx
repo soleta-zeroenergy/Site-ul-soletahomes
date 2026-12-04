@@ -14,7 +14,7 @@ import {
 
 export const metadata: Metadata = {
   ...withCanonical("/careers"),
-  title: "Careers | Soleta",
+  title: "Careers",
   description:
     "Soleta is a small, precise organisation building timber homes across Europe and worldwide. We recruit carefully and not often — architects, engineers, production specialists, and specialists in local permitting legislation who want to do work that lasts.",
 };

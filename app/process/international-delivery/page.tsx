@@ -17,7 +17,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/process/international-delivery"),
-  title: "International Delivery | Process & Services | Soleta",
+  title: "International Delivery | Process & Services",
   description:
     "How Soleta works with international clients — what is usually coordinated directly, what remains local or project-dependent, and how delivery scope is confirmed during feasibility.",
 };

@@ -9,7 +9,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/architecture/post-beam"),
-  title: "Post & Beam Construction | Timber Frame System | Soleta",
+  title: "Post & Beam Construction | Timber Frame System",
   description:
     "The glulam post-and-beam timber frame is manufactured in our factory and assembled on your site in just a few days. Full technical specifications and wall build-up.",
 };

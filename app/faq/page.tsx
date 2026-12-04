@@ -9,7 +9,7 @@ import { faqCategories } from "@/lib/content/faq";
 
 export const metadata: Metadata = {
   ...withCanonical("/faq"),
-  title: "Frequently Asked Questions | Soleta",
+  title: "Frequently Asked Questions",
   description:
     "Answers to the most common questions about Soleta homes — models and custom design, pricing, process, permits, materials, performance and aftercare.",
 };

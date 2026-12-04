@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withCanonical } from "@/lib/seo";
 import { Hero }          from "@/components/sections/Hero";
 import { SectionIntro }  from "@/components/sections/SectionIntro";
 import { CardGrid }      from "@/components/sections/CardGrid";
@@ -13,6 +14,7 @@ import {
 } from "@/lib/content/professionals";
 
 export const metadata: Metadata = {
+  ...withCanonical("/professionals"),
   title: "For Professionals",
   description:
     "Architects, developers, hospitality operators, and strategic partners — how Soleta collaborates with professionals to deliver exceptional timber architecture.",

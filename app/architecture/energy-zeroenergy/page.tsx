@@ -10,7 +10,7 @@ import { cn } from "@/lib/cn";
 
 export const metadata: Metadata = {
   ...withCanonical("/architecture/energy-zeroenergy"),
-  title:       "ZeroEnergy | Architecture & Design | Soleta",
+  title:       "ZeroEnergy | Architecture & Design",
   description: "Soleta ZeroEnergy, design-led energy performance for timber homes. Envelope-first approach, passive solar, MVHR, and renewable systems sized according to the site.",
 };
 

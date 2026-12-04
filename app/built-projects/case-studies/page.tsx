@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/built-projects/case-studies"),
-  title:       "Case Studies | Built Projects | Soleta",
+  title:       "Case Studies | Built Projects",
   description: "In-depth case studies of Soleta homes — the site, the challenge, the design decisions, and the outcome.",
 };
 

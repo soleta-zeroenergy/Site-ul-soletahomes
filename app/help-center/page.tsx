@@ -9,7 +9,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/structured-data-helpers";
 /* ── Metadata ────────────────────────────────────────────────────────────── */
 export const metadata: Metadata = {
   ...withCanonical("/help-center"),
-  title:       "Help Center | Soleta Homes",
+  title:       "Help Center",
   description:
     "Practical answers to the questions clients ask before a project is fully defined — budget, land, process, flexibility, timing, and what to prepare.",
 };

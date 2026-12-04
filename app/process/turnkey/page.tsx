@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/process/turnkey"),
-  title: "Turnkey Delivery | Process & Services | Soleta",
+  title: "Turnkey Delivery | Process & Services",
   description:
     "Final finishes, systems commissioning, and structured handover. What turnkey includes, what the documentation pack contains, and what happens after you move in.",
 };

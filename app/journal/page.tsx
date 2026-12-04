@@ -14,7 +14,7 @@ import {
 /* ── Metadata ────────────────────────────────────────────────────────────── */
 export const metadata: Metadata = {
   ...withCanonical("/journal"),
-  title:       "Journal | Soleta Homes",
+  title:       "Journal",
   description:
     "Practical articles for clients evaluating land, design direction, budget logic, and the early decisions that shape a timber home project.",
 };

@@ -13,7 +13,7 @@ import {
 
 export const metadata: Metadata = {
   ...withCanonical("/sustainability"),
-  title: "Sustainability | Carbon Storage, Natural Materials | Soleta",
+  title: "Sustainability | Carbon Storage, Natural Materials",
   description:
     "30–40 tonnes of CO₂ stored per home. 97% organic materials. No excavation foundations. How Soleta builds light and builds to last — with the qualifications those statements require.",
 };

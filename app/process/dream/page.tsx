@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/process/dream"),
-  title: "Dream | Process & Services | Soleta",
+  title: "Dream | Process & Services",
   description:
     "The first conversation — understanding your site, your vision, and your brief. No sales pitch. An honest assessment of what is feasible before any commitment.",
 };

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withCanonical } from "@/lib/seo";
 import { Hero }          from "@/components/sections/Hero";
 import { SectionIntro }  from "@/components/sections/SectionIntro";
 import { CardGrid }      from "@/components/sections/CardGrid";
@@ -15,6 +16,7 @@ import {
 } from "@/lib/content/diy-e-shop";
 
 export const metadata: Metadata = {
+  ...withCanonical("/diy-e-shop"),
   title: "DIY & E-Shop",
   description:
     "Guides, material specifications, and frame components for self-builders working with Soleta timber construction — coming soon.",

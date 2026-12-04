@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/architecture"),
-  title: "Architecture & Design | Soleta",
+  title: "Architecture & Design",
   description:
     "Design language, structural system, healthy materials and energy performance — shaped as one integrated approach. How every Soleta home is conceived and built.",
 };

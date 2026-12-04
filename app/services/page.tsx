@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { withCanonical } from "@/lib/seo";
 import { Hero }          from "@/components/sections/Hero";
 import { SectionIntro }  from "@/components/sections/SectionIntro";
 import { ValuesGrid }    from "@/components/sections/ValuesGrid";
@@ -13,6 +14,7 @@ import {
 } from "@/lib/content/services";
 
 export const metadata: Metadata = {
+  ...withCanonical("/services"),
   title: "Services",
   description:
     "End-to-end capability — private consulting, custom architectural design, permits, interior design, post&beam construction, and long-term aftercare.",

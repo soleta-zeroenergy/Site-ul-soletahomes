@@ -15,7 +15,7 @@ import {
 
 export const metadata: Metadata = {
   ...withCanonical("/collection"),
-  title: "The Collection | Soleta Homes",
+  title: "The Collection",
   description:
     "Explore three distinct directions — Signature, Classic, and Holiday & Retreat. Timber homes shaped around the way you want to live.",
 };

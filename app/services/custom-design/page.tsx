@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/services/custom-design"),
-  title: "Custom Design | Services | Soleta",
+  title: "Custom Design | Services",
   description:
     "Full architectural design from first principles — for clients whose brief, site or vision cannot be resolved by adapting a standard model. System-led, not system-limited.",
 };

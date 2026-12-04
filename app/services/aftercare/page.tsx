@@ -9,7 +9,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/services/aftercare"),
-  title: "Aftercare | Services | Soleta",
+  title: "Aftercare | Services",
   description:
     "Annual inspections, maintenance guidance, warranty coordination and technical support. A separately booked programme for Soleta homes — available from handover.",
 };

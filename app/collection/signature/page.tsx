@@ -6,7 +6,7 @@ import { faqSchema, breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/collection/signature"),
-  title: "Signature Homes | Bespoke Timber Architecture | Soleta",
+  title: "Signature Homes | Bespoke Timber Architecture",
   description:
     "Landmark architecture for landmark sites. Every Signature home is a one-of-a-kind collaboration between client, site, and our design team.",
 };

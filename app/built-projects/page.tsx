@@ -13,7 +13,7 @@ import { breadcrumbSchema } from "@/lib/structured-data-helpers";
 
 export const metadata: Metadata = {
   ...withCanonical("/built-projects"),
-  title:       "Built Projects | Homes We Have Built | Soleta",
+  title:       "Built Projects | Homes We Have Built",
   description:
     "More than 86 Soleta homes built across Romania, France, Germany, Austria, and beyond. Explore private residences, holiday homes, and case studies.",
 };
