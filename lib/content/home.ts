@@ -160,7 +160,7 @@ export const homeProjects: ProjectGridProps = {
   body:     "Each project responds differently to land, climate, and daily life — but all reflect the same pursuit of calm architecture, natural materiality, and long-term quality.",
   projects: [
     {
-      imageSrc: "https://img.soletahomes.com/sh-home-built-work-Aquarius-04-800x600-4x3.webp",
+      imageSrc: "/images/soleta-bravelle-1448x1086.webp",
       imageAlt: "Soleta Bravelle — alpine Signature private residence",
       title:    "Soleta Bravelle",
       location: "Europe",
@@ -169,7 +169,7 @@ export const homeProjects: ProjectGridProps = {
       href:     "/built-projects/private-residences/soleta-bravelle",
     },
     {
-      imageSrc: "https://img.soletahomes.com/sh-home-built-work-Aurora-05-800x600-4x3.webp",
+      imageSrc: "/images/soleta-valeria-1448x1086.webp",
       imageAlt: "Soleta Valeria — pre-alpine Signature home",
       title:    "Soleta Valeria",
       location: "Europe",
@@ -178,7 +178,7 @@ export const homeProjects: ProjectGridProps = {
       href:     "/built-projects/private-residences/soleta-valeria",
     },
     {
-      imageSrc: "https://img.soletahomes.com/sh-home-built-work-Life-06-800x600-4x3.webp",
+      imageSrc: "/images/soleta-verena-1448x1086.webp",
       imageAlt: "Soleta Verena — holiday home",
       title:    "Soleta Verena",
       location: "Europe",
@@ -199,15 +199,15 @@ export const homeWhoWeWorkWith = {
       title: "Private Residences",
       body:  "Permanent family homes, architect-designed for a specific site and a specific way of living.",
       href:  "/built-projects/private-residences",
-      imageSrc: "/images/Aquarius800x600.webp",
-      imageAlt: "Soleta Bravelle — a substantial timber-and-glass family residence set against a mountain backdrop",
+      imageSrc: "/images/private-residences-1600x900.webp",
+      imageAlt: "A timber-and-glass family residence on a stone base, lit at dusk",
     },
     {
       title: "Holiday Homes & Retreats",
       body:  "Second homes and seasonal retreats in landscapes where quiet and connection matter.",
       href:  "/built-projects/holiday-homes",
-      imageSrc: "/images/Life800x600.webp",
-      imageAlt: "A compact post-and-beam retreat with an open timber deck set in a garden landscape",
+      imageSrc: "/images/holiday-homes-1600x900.webp",
+      imageAlt: "A post-and-beam retreat on a planted hillside, lit in the evening",
     },
   ],
   cta: { label: "See all built projects", href: "/built-projects" },

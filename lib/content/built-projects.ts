@@ -152,7 +152,7 @@ export const projects: BuiltProject[] = [
     status:   "completed",
     featured: false,
 
-    imageSrc: "/images/Aquarius800x600.webp",
+    imageSrc: "/images/soleta-bravelle-1448x1086.webp",
     imageAlt: "Soleta Bravelle exterior — alpine Signature home",
     gallery:  [],
 
@@ -225,7 +225,7 @@ export const projects: BuiltProject[] = [
     model:    "Signature",
     status:   "completed",
 
-    imageSrc: "/images/Aurora800x600.webp",
+    imageSrc: "/images/soleta-valeria-1448x1086.webp",
     imageAlt: "Exterior of Soleta Valeria",
     gallery:  [],
 
@@ -480,7 +480,7 @@ export const projects: BuiltProject[] = [
     status:   "completed",
     featured: true,
 
-    imageSrc: "/images/Life800x600.webp",
+    imageSrc: "/images/soleta-verena-1448x1086.webp",
     imageAlt: "Exterior, Soleta Verena",
     gallery:  [],
 

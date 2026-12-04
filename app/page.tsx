@@ -285,7 +285,7 @@ export default function HomePage() {
                 href={block.href}
                 className="group flex flex-col overflow-hidden rounded-sm bg-white shadow-[0_1px_2px_rgba(26,23,20,0.06),0_8px_24px_rgba(26,23,20,0.08)] transition-shadow duration-200 hover:shadow-[0_2px_4px_rgba(26,23,20,0.08),0_16px_36px_rgba(26,23,20,0.14)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden">
+                <div className="relative aspect-[16/9] w-full overflow-hidden">
                   <Image
                     src={block.imageSrc}
                     alt={block.imageAlt}
