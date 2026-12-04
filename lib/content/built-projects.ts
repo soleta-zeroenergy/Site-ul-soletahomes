@@ -226,16 +226,16 @@ export const projects: BuiltProject[] = [
     status:   "completed",
 
     imageSrc: "/images/soleta-valeria-1448x1086.webp",
-    imageAlt: "Exterior of Soleta Valeria",
+    imageAlt: "Soleta Valeria — timber upper floor on stone pillars, set on a green slope among palm trees",
     gallery:  [],
 
     summary:
-      "A Signature home in a pre-alpine area at 810 m altitude — strict height limits for planning approval, moderate snow loads, exclusively natural materials.",
+      "A Signature home raised on stone above a sloping garden — a timber living floor, a sheltering folded roof and a deep terrace open to the landscape.",
 
     description: [
-      "Soleta Valeria sits in a pre-alpine area at 810 m altitude — a location with pronounced seasonal variation and strict planning height limits that shaped the massing from the outset.",
-      "The Signature frame was specified for the site's snow load class. Natural materials were used exclusively throughout — charred timber cladding, natural wood fibre insulation, stone thresholds.",
-      "The result is a home that belongs to its pre-alpine landscape while meeting every planning requirement and delivering the spatial quality the site and brief demanded.",
+      "Soleta Valeria is lifted above its sloping garden on a base of natural stone walls and pillars. The main living floor sits at the height of the surrounding greenery, with long views and room for air to move beneath and around it.",
+      "Above the stone, the house is timber. A broad folded roof wraps the upper level, a screen of vertical timber slats filters sun and gives privacy, and an open pergola extends the structure toward the garden.",
+      "The result is a home with two clear characters — solid and grounded below, light and open above — joined by a terrace made for living outdoors.",
     ],
 
     specs: [
@@ -247,14 +247,14 @@ export const projects: BuiltProject[] = [
     ],
 
     caseStudy: {
-      challenge:  "A suburban, south-facing plot with rules governing height and setbacks, combined with the requirement to use natural building materials.",
-      approach:   "Signature frame specified for site conditions. Exclusively natural materials — charred timber cladding, wood fibre insulation, stone thresholds. Massing resolved within planning height and setback limits.",
-      outcome:    "Planning consent on first submission. Build completed within the construction season. Home performs with exclusively natural materials.",
+      challenge:  "A sloping plot, and the wish to live level with the landscape while staying protected from strong sun and rain.",
+      approach:   "A stone base absorbs the slope. A timber living floor sits above it, under a broad roof, with vertical slats and a pergola providing shade.",
+      outcome:    "An elevated, well-shaded home with a deep terrace and open views over the garden.",
       highlights: [
-        "South-facing within strict height and setback limits",
-        "Exclusively natural materials throughout",
-        "Planning consent on first submission",
-        "Charred timber cladding — fire rated, zero maintenance",
+        "Natural stone base and pillars",
+        "Timber structure under a broad folded roof",
+        "Vertical timber screen for shade and privacy",
+        "Raised terrace with an open pergola",
       ],
     },
 
