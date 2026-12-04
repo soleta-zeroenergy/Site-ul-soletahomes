@@ -50,7 +50,7 @@ const nextConfig = {
       },
       {
         source:      "/built-projects/holiday-homes/house-soleta-fly",
-        destination: "/built-projects/holiday-homes/house-soleta-verena",
+        destination: "/built-projects/holiday-homes/soleta-verena",
         permanent:   true,
       },
       // www -> apex. Vercel serves both hosts with 200 and has no domain

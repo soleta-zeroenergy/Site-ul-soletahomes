@@ -348,7 +348,7 @@ export const projects: BuiltProject[] = [
       "A Soleta Signature home set in a green suburban neighbourhood, designed to stand out in the landscape while offering full-height glazing on all sides.",
 
     description: [
-      "House Soleta VANAU presented a rare challenge: a flat site, with strict planning requirements for a setback from the edge of the lake and seismic conditions. The brief was to create a home that felt rooted in the landscape — not imposed upon it.",
+      "Soleta VANAU presented a rare challenge: a flat site, with strict planning requirements for a setback from the edge of the lake and seismic conditions. The brief was to create a home that felt rooted in the landscape — not imposed upon it.",
       "The structural solution uses a combination of masonry and reinforced concrete with an extended post-and-beam glulam frame, with cantilevered sections that minimise ground contact and reduce visual mass. The visible glulam elements gradually integrate the building into the character of the neighbourhood.",
       "Full-height glazing on the façades and side elevations frames the surrounding landscape like a living artwork. Triple-glazed units with thermal breaks ensure envelope performance down to -25°C; the house is heated by a heat pump.",
     ],
@@ -466,13 +466,13 @@ export const projects: BuiltProject[] = [
       { label: "Energy",     value: "A+" },
     ],
 
-    relatedSlugs: ["villa-vanau", "house-soleta-verena"],
+    relatedSlugs: ["villa-vanau", "soleta-verena"],
   },
 
   {
-    slug:     "house-soleta-verena",
+    slug:     "soleta-verena",
     category: "holiday-homes",
-    title:    "House Soleta Verena",
+    title:    "Soleta Verena",
     location: "Europe",
     year:     "2024",
     area:     "42 m²",
@@ -481,14 +481,14 @@ export const projects: BuiltProject[] = [
     featured: true,
 
     imageSrc: "/images/Life800x600.webp",
-    imageAlt: "Exterior, House Soleta Verena",
+    imageAlt: "Exterior, Soleta Verena",
     gallery:  [],
 
     summary:
       "A compact mountain village retreat — 42 m², zero excavation, designed for both personal use and boutique rental.",
 
     description: [
-      "House Soleta Verena occupies a narrow plot in a mountain village — a position that required zero excavation and precise placement to respect the existing built fabric.",
+      "Soleta Verena occupies a narrow plot in a mountain village — a position that required zero excavation and precise placement to respect the existing built fabric.",
       "The 42 m² form is compact by intent: a single space that opens fully to its setting, with a sleeping mezzanine that keeps the ground plan generous without expanding the footprint.",
       "Ground screw foundations were installed in a single day. The ZeroEnergy solar-plus-battery system makes the home fully self-sufficient throughout the active seasons.",
     ],
@@ -522,21 +522,21 @@ export const projects: BuiltProject[] = [
   {
     slug:     "soleta-edge",
     category: "private-residences",
-    title:    "House Soleta Edge",
+    title:    "Soleta Edge",
     location: "Europe",
     year:     "2022",
     model:    "Classic",
     status:   "completed",
 
     imageSrc: "/images/Signature800x533.webp",
-    imageAlt: "Exterior of House Soleta Edge",
+    imageAlt: "Exterior of Soleta Edge",
     gallery:  [],
 
     summary:
       "A Classic home on the outskirts of a suburban settlement — south-facing, strict setback rules, with a requirement for enhanced thermal and acoustic insulation.",
 
     description: [
-      "House Soleta Edge occupies a plot on the outskirts of a suburban settlement — south-facing, with strict setback rules from the property boundaries that shaped every aspect of the massing.",
+      "Soleta Edge occupies a plot on the outskirts of a suburban settlement — south-facing, with strict setback rules from the property boundaries that shaped every aspect of the massing.",
       "The client's requirement for enhanced thermal and acoustic insulation drove the wall build-up specification beyond standard. Natural wood fibre insulation at increased thickness, combined with a vapour-permeable membrane, delivers measurably superior performance.",
       "The result is a home that performs at the top of its envelope specification while remaining within all planning constraints.",
     ],
