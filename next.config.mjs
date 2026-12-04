@@ -34,6 +34,11 @@ const nextConfig = {
     return [
       // Projects renamed 2026-12-04: keep the old addresses working.
       {
+        source:      "/built-projects/private-residences/house-bezmalinovic",
+        destination: "/built-projects/private-residences/soleta-bravelle-croatia",
+        permanent:   true,
+      },
+      {
         source:      "/built-projects/private-residences/soleta-aquarius",
         destination: "/built-projects/private-residences/soleta-bravelle",
         permanent:   true,

@@ -435,9 +435,9 @@ export const projects: BuiltProject[] = [
   },
 
   {
-    slug:     "house-bezmalinovic",
+    slug:     "soleta-bravelle-croatia",
     category: "private-residences",
-    title:    "House Bezmalinovic",
+    title:    "Soleta Bravelle",
     location: "Croatia",
     year:     "2019",
     area:     "150 m²",
@@ -446,14 +446,14 @@ export const projects: BuiltProject[] = [
     featured: true,
 
     imageSrc: "/images/Classic800x533.webp",
-    imageAlt: "House Bezmalinovic exterior, Croatia",
+    imageAlt: "Soleta Bravelle exterior, Croatia",
     gallery:  [],
 
     summary:
       "A Classic Soleta home in a mountainous area of Croatia, designed for year-round family living.",
 
     description: [
-      "House Bezmalinovic sits in a mountainous region of Croatia — a site with pronounced seasonal variation and a landscape that demanded careful orientation and material choices.",
+      "Soleta Bravelle sits in a mountainous region of Croatia — a site with pronounced seasonal variation and a landscape that demanded careful orientation and material choices.",
       "The Classic 120 was configured for full-time family occupation, with generous living spaces on the ground floor and three bedrooms oriented to capture morning light and mountain views.",
       "Natural wood fibre insulation and a passive solar orientation ensure thermal comfort through both summer and winter without reliance on mechanical systems.",
     ],
@@ -514,7 +514,7 @@ export const projects: BuiltProject[] = [
       ],
     },
 
-    relatedSlugs: ["house-bezmalinovic"],
+    relatedSlugs: ["soleta-bravelle-croatia"],
   },
 
   /* ── Case study projects ────────────────────────────────────────────────── */
