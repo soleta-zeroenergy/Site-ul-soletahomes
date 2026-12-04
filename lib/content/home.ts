@@ -160,7 +160,7 @@ export const homeProjects: ProjectGridProps = {
   body:     "Each project responds differently to land, climate, and daily life — but all reflect the same pursuit of calm architecture, natural materiality, and long-term quality.",
   projects: [
     {
-      imageSrc: "/images/soleta-bravelle-1448x1086.webp",
+      imageSrc: "/images/soleta-bravelle-800x600.webp",
       imageAlt: "Soleta Bravelle — alpine Signature private residence",
       title:    "Soleta Bravelle",
       location: "Europe",
@@ -169,7 +169,7 @@ export const homeProjects: ProjectGridProps = {
       href:     "/built-projects/private-residences/soleta-bravelle",
     },
     {
-      imageSrc: "/images/soleta-valeria-1448x1086.webp",
+      imageSrc: "/images/soleta-valeria-800x600.webp",
       imageAlt: "Soleta Valeria — pre-alpine Signature home",
       title:    "Soleta Valeria",
       location: "Europe",
@@ -178,7 +178,7 @@ export const homeProjects: ProjectGridProps = {
       href:     "/built-projects/private-residences/soleta-valeria",
     },
     {
-      imageSrc: "/images/soleta-verena-1448x1086.webp",
+      imageSrc: "/images/soleta-verena-800x600.webp",
       imageAlt: "Soleta Verena — holiday home",
       title:    "Soleta Verena",
       location: "Europe",
