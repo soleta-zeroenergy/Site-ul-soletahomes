@@ -107,7 +107,7 @@ export default function TermsPage() {
               letterSpacing: "0.04em",
             }}
           >
-            Last updated: April 2026
+            Last updated: December 2026
           </p>
         </div>
       </section>
@@ -177,6 +177,11 @@ export default function TermsPage() {
                   Website content does not by itself constitute a binding offer,
                   technical guarantee, regulatory approval, or contractual commitment of
                   any kind.
+                </p>
+                <p style={prose.p}>
+                  Images of built projects are based on real Soleta homes. In some of
+                  them the setting has been digitally enhanced, including with AI tools,
+                  so the surroundings shown may differ from the actual site.
                 </p>
               </div>
 
@@ -361,7 +366,7 @@ export default function TermsPage() {
               letterSpacing: "0.04em",
             }}
           >
-            Last updated: April 2026
+            Last updated: December 2026
           </p>
         </div>
       </section>
