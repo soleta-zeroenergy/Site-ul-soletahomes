@@ -71,7 +71,7 @@ export function Header() {
         <div className="container-site flex h-full items-center justify-between gap-6">
           <Link href="/" aria-label="Soleta Homes homepage" className="flex shrink-0 items-center gap-3">
             <Image
-              src="/logo/Sigla%20Verde%20%2318392B.png"
+              src="/logo/sigla-verde-18392b.png"
               alt=""
               width={36}
               height={36}

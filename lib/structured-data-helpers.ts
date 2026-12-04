@@ -5,7 +5,7 @@ export function organizationSchema() {
     "@id": "https://soletahomes.com/#organization",
     name: "Soleta Homes",
     url: "https://soletahomes.com",
-    logo: "https://soletahomes.com/logo/Sigla%20Verde%20%2318392B.png",
+    logo: "https://soletahomes.com/logo/sigla-verde-18392b.png",
     description:
       "Premium timber frame homes designed and built in Romania. ZeroEnergy architecture, natural materials, delivered across Europe.",
     sameAs: [
