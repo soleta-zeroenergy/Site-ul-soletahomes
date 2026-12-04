@@ -52,7 +52,7 @@ export default function HealthyMaterialsPage() {
       >
         <Image
           src="https://img.soletahomes.com/hero_healthy_materials_3000x975.webp"
-          alt="Soleta Aurora — natural timber materials"
+          alt="Soleta Valeria — natural timber materials"
           fill
           priority
           className="object-contain"

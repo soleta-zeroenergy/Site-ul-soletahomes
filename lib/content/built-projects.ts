@@ -141,9 +141,9 @@ export const categoryMeta: CategoryMeta[] = [
 
 export const projects: BuiltProject[] = [
   {
-    slug:     "soleta-aquarius",
+    slug:     "soleta-bravelle",
     category: "private-residences",
-    title:    "Soleta Aquarius",
+    title:    "Soleta Bravelle",
     location: "Europe",
     year:     "2023",
     area:     "142 m²",
@@ -153,7 +153,7 @@ export const projects: BuiltProject[] = [
     featured: false,
 
     imageSrc: "/images/Aquarius800x600.webp",
-    imageAlt: "Soleta Aquarius exterior — alpine Signature home",
+    imageAlt: "Soleta Bravelle exterior — alpine Signature home",
     gallery:  [],
 
     summary:
@@ -216,9 +216,9 @@ export const projects: BuiltProject[] = [
   },
 
   {
-    slug:     "soleta-aurora",
+    slug:     "soleta-valeria",
     category: "private-residences",
-    title:    "Soleta Aurora",
+    title:    "Soleta Valeria",
     location: "Europe",
     year:     "2022",
     area:     "120 m²",
@@ -226,14 +226,14 @@ export const projects: BuiltProject[] = [
     status:   "completed",
 
     imageSrc: "/images/Aurora800x600.webp",
-    imageAlt: "Exterior of Soleta Aurora",
+    imageAlt: "Exterior of Soleta Valeria",
     gallery:  [],
 
     summary:
       "A Signature home in a pre-alpine area at 810 m altitude — strict height limits for planning approval, moderate snow loads, exclusively natural materials.",
 
     description: [
-      "Soleta Aurora sits in a pre-alpine area at 810 m altitude — a location with pronounced seasonal variation and strict planning height limits that shaped the massing from the outset.",
+      "Soleta Valeria sits in a pre-alpine area at 810 m altitude — a location with pronounced seasonal variation and strict planning height limits that shaped the massing from the outset.",
       "The Signature frame was specified for the site's snow load class. Natural materials were used exclusively throughout — charred timber cladding, natural wood fibre insulation, stone thresholds.",
       "The result is a home that belongs to its pre-alpine landscape while meeting every planning requirement and delivering the spatial quality the site and brief demanded.",
     ],
@@ -322,7 +322,7 @@ export const projects: BuiltProject[] = [
       author: "Owner, Haus Tegernsee",
     },
 
-    relatedSlugs: ["soleta-aquarius"],
+    relatedSlugs: ["soleta-bravelle"],
   },
 
   /* ── Featured projects ──────────────────────────────────────────────────── */
@@ -400,13 +400,13 @@ export const projects: BuiltProject[] = [
       ],
     },
 
-    relatedSlugs: ["soleta-aquarius", "soleta-aquarius-michael"],
+    relatedSlugs: ["soleta-bravelle", "soleta-bravelle-michael"],
   },
 
   {
-    slug:     "soleta-aquarius-michael",
+    slug:     "soleta-bravelle-michael",
     category: "private-residences",
-    title:    "Soleta Aquarius - Michael",
+    title:    "Soleta Bravelle - Michael",
     location: "Europe",
     year:     "2024",
     area:     "155 m²",
@@ -415,14 +415,14 @@ export const projects: BuiltProject[] = [
     featured: false,
 
     imageSrc: "/images/Aquarius800x600.webp",
-    imageAlt: "Soleta Aquarius Michael exterior",
+    imageAlt: "Soleta Bravelle Michael exterior",
     gallery:  [],
 
     summary:
       "A Signature home designed for a challenging site — built to the highest standards of natural materials and energy performance.",
 
     description: [
-      "Soleta Aquarius — Michael is a Signature home adapted to a site with demanding planning and environmental constraints. Natural materials throughout, high envelope performance.",
+      "Soleta Bravelle — Michael is a Signature home adapted to a site with demanding planning and environmental constraints. Natural materials throughout, high envelope performance.",
     ],
 
     specs: [
@@ -466,13 +466,13 @@ export const projects: BuiltProject[] = [
       { label: "Energy",     value: "A+" },
     ],
 
-    relatedSlugs: ["villa-vanau", "house-soleta-fly"],
+    relatedSlugs: ["villa-vanau", "house-soleta-verena"],
   },
 
   {
-    slug:     "house-soleta-fly",
+    slug:     "house-soleta-verena",
     category: "holiday-homes",
-    title:    "House Soleta Fly",
+    title:    "House Soleta Verena",
     location: "Europe",
     year:     "2024",
     area:     "42 m²",
@@ -481,14 +481,14 @@ export const projects: BuiltProject[] = [
     featured: true,
 
     imageSrc: "/images/Life800x600.webp",
-    imageAlt: "Exterior, House Soleta Fly",
+    imageAlt: "Exterior, House Soleta Verena",
     gallery:  [],
 
     summary:
       "A compact mountain village retreat — 42 m², zero excavation, designed for both personal use and boutique rental.",
 
     description: [
-      "House Soleta Fly occupies a narrow plot in a mountain village — a position that required zero excavation and precise placement to respect the existing built fabric.",
+      "House Soleta Verena occupies a narrow plot in a mountain village — a position that required zero excavation and precise placement to respect the existing built fabric.",
       "The 42 m² form is compact by intent: a single space that opens fully to its setting, with a sleeping mezzanine that keeps the ground plan generous without expanding the footprint.",
       "Ground screw foundations were installed in a single day. The ZeroEnergy solar-plus-battery system makes the home fully self-sufficient throughout the active seasons.",
     ],
@@ -560,7 +560,7 @@ export const projects: BuiltProject[] = [
       ],
     },
 
-    relatedSlugs: ["soleta-aurora"],
+    relatedSlugs: ["soleta-valeria"],
   },
 
   {
@@ -605,7 +605,7 @@ export const projects: BuiltProject[] = [
       ],
     },
 
-    relatedSlugs: ["soleta-aurora"],
+    relatedSlugs: ["soleta-valeria"],
   },
 ];
 

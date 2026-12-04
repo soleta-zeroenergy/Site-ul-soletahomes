@@ -54,7 +54,7 @@ export default function InteriorDesignPage() {
       >
         <Image
           src="https://img.soletahomes.com/hero_interior_design_3000x975.webp"
-          alt="Soleta Aurora — material continuity from structure to surface"
+          alt="Soleta Valeria — material continuity from structure to surface"
           fill
           priority
           className="object-contain"

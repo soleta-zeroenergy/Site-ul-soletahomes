@@ -32,6 +32,27 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Projects renamed 2026-12-04: keep the old addresses working.
+      {
+        source:      "/built-projects/private-residences/soleta-aquarius",
+        destination: "/built-projects/private-residences/soleta-bravelle",
+        permanent:   true,
+      },
+      {
+        source:      "/built-projects/private-residences/soleta-aurora",
+        destination: "/built-projects/private-residences/soleta-valeria",
+        permanent:   true,
+      },
+      {
+        source:      "/built-projects/private-residences/soleta-aquarius-michael",
+        destination: "/built-projects/private-residences/soleta-bravelle-michael",
+        permanent:   true,
+      },
+      {
+        source:      "/built-projects/holiday-homes/house-soleta-fly",
+        destination: "/built-projects/holiday-homes/house-soleta-verena",
+        permanent:   true,
+      },
       // www -> apex. Vercel serves both hosts with 200 and has no domain
       // redirect configured, so the canonical host is enforced here.
       {
