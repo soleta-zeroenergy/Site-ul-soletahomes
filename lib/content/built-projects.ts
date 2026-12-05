@@ -222,7 +222,7 @@ export const projects: BuiltProject[] = [
     location: "Europe",
     year:     "2022",
     area:     "120 m²",
-    model:    "Signature",
+    model:    "Classic",
     status:   "completed",
 
     imageSrc: "/images/soleta-valeria-1448x1086.webp",
@@ -230,7 +230,7 @@ export const projects: BuiltProject[] = [
     gallery:  [],
 
     summary:
-      "A Signature home raised on stone above a sloping garden — a timber living floor, a sheltering folded roof and a deep terrace open to the landscape.",
+      "A Classic home raised on stone above a sloping garden — a timber living floor, a sheltering folded roof and a deep terrace open to the landscape.",
 
     description: [
       "Soleta Valeria is lifted above its sloping garden on a base of natural stone walls and pillars. The main living floor sits at the height of the surrounding greenery, with long views and room for air to move beneath and around it.",
@@ -242,7 +242,7 @@ export const projects: BuiltProject[] = [
       { label: "Location",   value: "Europe" },
       { label: "Year",       value: "2022" },
       { label: "Area",       value: "120 m²" },
-      { label: "Collection", value: "Signature" },
+      { label: "Collection", value: "Classic" },
       { label: "Energy",     value: "A+" },
     ],
 

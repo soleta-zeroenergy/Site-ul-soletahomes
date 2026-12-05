@@ -170,7 +170,7 @@ export const homeProjects: ProjectGridProps = {
     },
     {
       imageSrc: "/images/soleta-valeria-800x600.webp",
-      imageAlt: "Soleta Valeria — Signature home on a stone base",
+      imageAlt: "Soleta Valeria — Classic home on a stone base",
       title:    "Soleta Valeria",
       location: "Europe",
       category: "Private Residence",
