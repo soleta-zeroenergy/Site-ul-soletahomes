@@ -415,9 +415,9 @@ export const signatureModel: HomeModel = {
   floorPlans: [],  // No assets — floor plan section omitted
 
   variants: [
-    { name: "Soleta Signature\nCasa Altavira",   area: "120–200 m²", bedrooms: "3–4 bedrooms", price: "On request" },
-    { name: "Soleta Signature\nCasa Montevera",  area: "200–350 m²", bedrooms: "4–6 bedrooms", price: "On request" },
-    { name: "Soleta Signature\nCasa Bellavista", area: "350 m²+",    bedrooms: "6+ bedrooms",  price: "On request" },
+    { name: "Soleta Signature\nAltavira", area: "125.7 m²", bedrooms: "3 bedrooms · 3 bathrooms · 2 levels", price: "On request" },
+    { name: "Soleta Signature\nAurora", area: "130 m²", bedrooms: "3 bedrooms · 2 bathrooms + separate WC · 2 levels", price: "On request" },
+    { name: "Soleta Signature\nBravelle", area: "144 m²", bedrooms: "3 bedrooms · 3 bathrooms + separate WC · 2 levels", price: "On request" },
   ],
 
   customizable: [
