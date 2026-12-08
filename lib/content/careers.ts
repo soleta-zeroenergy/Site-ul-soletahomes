@@ -42,7 +42,7 @@ export const careersValues = [
 
 export const careersOpenings = {
   heading: "Current openings and open applications",
-  body: "We do not maintain a rolling jobs board. We recruit when a specific need arises and when the right person appears — not to fill a headcount. If you are an architect, structural engineer, production specialist or project manager with relevant experience in timber construction or high-performance residential architecture, we welcome an introduction. Send your portfolio, a summary of your relevant experience, and a note on what draws you to this kind of work to studio@soletahomes.com. We read everything we receive. We respond when there is a relevant conversation to be had.",
+  body: "We do not maintain a rolling jobs board. We recruit when a specific need arises and when the right person appears — not to fill a headcount. If you are an architect, structural engineer, production specialist or project manager with relevant experience in timber construction or high-performance residential architecture, we welcome an introduction. Send your portfolio, a summary of your relevant experience, and a note on what draws you to this kind of work to office@soletahomes.com. We read everything we receive. We respond when there is a relevant conversation to be had.",
 };
 
 export const careersSupportBlock = {
