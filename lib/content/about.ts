@@ -131,6 +131,6 @@ export const teamMembers = [
     name: "Cătălin Butmălai",
     role: "Founder & Design Director",
     bio: "16 years in timber construction. Creator of the Soleta ZeroEnergy concept.",
-    email: "catalin@soletahomes.com",
+    email: "office@soletahomes.com",
   },
 ];
